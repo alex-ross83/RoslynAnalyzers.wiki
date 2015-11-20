@@ -19,3 +19,21 @@ Got your proxy IP/port? Great! Next steps are easy:
 4. Profit!
 
 JK, with the previous steps you should be now all set up to start bashing all those nice git commands like git clone, git pull, git commit and so, or at least make the git extensions work!
+
+Finally, to undo all these settings (in case you are back at home with no proxy problems) just type:
+
+git config --global --unset http.proxy
+
+
+git config --global --unset https.proxy
+
+And voila!
+
+
+Not sure what your current settings are? Type these lines:
+
+git config --global --get http.proxy
+
+
+git config --global --get https.proxy
+
