@@ -4,5 +4,5 @@ Hopefully you have already figured out your way through GitHub and by this momen
 
 So first things first, you need to find what proxy you are using, don't cha? Ok, what I have tried is, from the command line:
 
-1 Type "ping wpad", this didn't work in my case, looks like they are using something more clever to set it up.
-2 
+1. Type "ping wpad", this didn't work in my case, looks like they are using something more clever to set it up.
+2.  
