@@ -5,4 +5,15 @@ Hopefully you have already figured out your way through GitHub and by this momen
 So first things first, you need to find what proxy you are using, don't cha? Ok, what I have tried is, from the command line:
 
 1. Type "ping wpad", this didn't work in my case, looks like they are using something more clever to set it up.
-2.  
+2. Open a browser, go to http://google.com and then, in the command line, type "netstat -ban". This will provide a list of connections made with the process id of each process. Go to Task Manager, and select View/Select Columns and enable PID (Process Identifier). Look for the PID of iexplore.exe in the list returned by netstat -ban This will reveal the proxy ip and port.
+
+Got your proxy IP/port? Great! Next steps are easy:
+
+1. Open Git Bash
+2. Type the following lines, replace proxyuser with your domain user and proxy.server.com:8080 with your proxy address and port from the previous steps:
+	git config --global http.proxy http://proxyuser:proxypwd@proxy.server.com:8080
+	git config --global https.proxy https://proxyuser:proxypwd@proxy.server.com:8080
+3. ????
+4. Profit!
+
+JK, with the previous steps you should be now all set up to start bashing all those nice git commands like git clone, git pull, git commit and so, or at least make the git extensions work!
