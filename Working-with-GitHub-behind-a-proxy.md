@@ -11,6 +11,7 @@ Got your proxy IP/port? Great! Next steps are easy:
 
 1. Open Git Bash
 2. Type the following lines, replace proxyuser with your domain user and proxy.server.com:8080 with your proxy address and port from the previous steps:
+
 	git config --global http.proxy http://proxyuser:proxypwd@proxy.server.com:8080
 	
 	git config --global https.proxy https://proxyuser:proxypwd@proxy.server.com:8080
